@@ -1,0 +1,73 @@
+{
+    "_readme": [
+        "This file locks the dependencies of your project to a known state",
+        "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
+        "This file is @generated automatically"
+    ],
+    "content-hash": "eaa78bf4b0a59e814200eee70eeba6bf",
+    "packages": [
+        {
+            "name": "lan/ebs-sdk",
+            "version": "1.2.5",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/spb-lan/ebs-sdk.git",
+                "reference": "42fa31c5cb4ff62c7868c96a22c279ca403f894b"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/spb-lan/ebs-sdk/zipball/42fa31c5cb4ff62c7868c96a22c279ca403f894b",
+                "reference": "42fa31c5cb4ff62c7868c96a22c279ca403f894b",
+                "shasum": ""
+            },
+            "require": {
+                "php": "5.3.* || 5.4.* || 5.5.* || 5.6.* || 7.0.* || 7.1.* || 7.2.* || 7.3.* || 7.4.*"
+            },
+            "require-dev": {
+                "codeception/codeception": "3.1.*",
+                "sami/sami": "3.*",
+                "squizlabs/php_codesniffer": "dev-master"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Lan\\Ebs\\Sdk\\": "src/",
+                    "Lan\\Ebs\\Sdk\\Classes\\": "src/classes/",
+                    "Lan\\Ebs\\Sdk\\Collection\\": "src/collection/",
+                    "Lan\\Ebs\\Sdk\\Helper\\": "src/helper/",
+                    "Lan\\Ebs\\Sdk\\Model\\": "src/model/",
+                    "Lan\\Ebs\\Sdk\\Test\\Unit\\": "tests/unit/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Denis Shestakov",
+                    "email": "das@landev.ru"
+                },
+                {
+                    "name": "Emil Limarenko",
+                    "email": "eal@landev.ru"
+                }
+            ],
+            "description": "Ebs SDK",
+            "support": {
+                "issues": "https://github.com/spb-lan/ebs-sdk/issues",
+                "source": "https://github.com/spb-lan/ebs-sdk/tree/1.2.5"
+            },
+            "time": "2020-09-18T07:57:50+00:00"
+        }
+    ],
+    "packages-dev": [],
+    "aliases": [],
+    "minimum-stability": "stable",
+    "stability-flags": [],
+    "prefer-stable": false,
+    "prefer-lowest": false,
+    "platform": [],
+    "platform-dev": [],
+    "plugin-api-version": "2.0.0"
+}

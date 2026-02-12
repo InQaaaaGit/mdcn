@@ -1,0 +1,228 @@
+
+.schedule-title {
+    color: #3966d0;
+    font-size: 24px;
+    font-weight: 800 !important;
+}
+
+.schedule-table thead td {
+    font-size: 20px !important;
+    color: #353538;
+}
+
+.schedule-table thead tr td {
+    font-size: 20px !important;
+}
+
+.schedule-table tbody td.schedule-table_info-column {
+    font-size: initial;
+}
+
+.schedule-table .cell {
+    padding: 0;
+}
+
+.schedule-table td.cell.c0 {
+    font-size: 18px;
+    color: #353538;
+    font-weight: bold;
+    padding-right: 45px;
+}
+
+.schedule-table td.cell.c0 span,
+.schedule-table td.cell.c1 span {
+    display: block;
+    padding: 15px 0 15px 0;
+    border-bottom: 1px solid #ccc;
+}
+
+
+.schedule-table td.cell.c1 {
+    font-size: 18px;
+    color: #353538;
+}
+
+.a.page-link {
+    margin-bottom: 0 !important;
+}
+
+.schedule-table_name {
+    display: inline-block !important;
+    padding: 0 !important;
+    border-bottom: none !important;
+    color: #d08f2e;
+}
+
+* {
+    font-family: "Poppins", sans-serif;
+}
+
+.schedule-table {
+    width: 100%;
+    border-collapse: collapse;
+    line-height: 20px;
+}
+
+.schedule-table td {
+    vertical-align: inherit;
+}
+
+.schedule-table thead {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.schedule-table td {
+    padding: 10px !important;
+}
+
+.schedule-table thead td {
+    padding-bottom: 25px;
+}
+
+.schedule-table_first-column,
+.schedule-table_second-column {
+    width: 20%;
+}
+
+.schedule-table_time-column,
+.schedule-table_place-column {
+    font-size: 18px !important;
+    font-weight: 500;
+    color: #3c3c3c;
+    vertical-align: top;
+}
+
+.schedule-table_time {
+    color: #000;
+}
+
+.schedule-table_adress {
+    font-size: 18px;
+    line-height: 28px;
+}
+
+.schedule-table_cabinet {
+    color: #000;
+    font-weight: 400;
+    padding: 7px 0 0 0;
+}
+
+.schedule-table tbody tr td {
+    border-bottom: 1px solid #dadada;
+    transition: all 0.4s ease-in-out;
+    cursor: pointer;
+}
+
+.schedule-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.schedule-table tbody tr:nth-child(odd) {
+    background-color: #fbfbfb;
+}
+
+.schedule-table_info-column {
+    width: 45%;
+}
+
+.schedule-table_type,
+.schedule-table_exam,
+.schedule-table_category{
+    font-weight: 400;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.type-color--red {
+    color: red;
+}
+
+.type-color--orange {
+    color: #d08600;
+}
+
+.type-color--blue {
+    color: #0d45ca;
+}
+
+.schedule-table_category {
+    color: #000000e6;
+}
+
+.schedule-table_categ.schedule-table_categoryory {
+    font-weight: 400;
+    color: #000;
+}
+
+.schedule-table tbody tr:hover td {
+    background-color: #eaeaea;
+}
+
+.attendance_link {
+    font-weight: 800;
+    font-size: 18px;
+    color: #0742cd !important;
+}
+
+.table-toggle-JS {
+    cursor: pointer;
+}
+
+.schedule-table-wrapper {
+    display: none;
+}
+.schedule-tabs a:before {
+    background-color: transparent;
+}
+.schedule__item  {
+    display: flex;
+    align-items: stretch;
+    background-color: #fff;
+    padding: 10px;
+    border: 1px solid transparent;
+    border-radius: 5px;
+    transition: all 0.4s ease-in-out;
+}
+
+.schedule__item-counter {
+    display: flex;
+    align-items: center;
+    background-color: #0d45ca;
+    color: #fff;
+    font-size: 20px;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin-right: 5px;
+}
+
+.schedule-item_date {
+    font-size: 16px;
+    line-height: 21px;
+}
+
+.schedule-item_day {
+    font-size: 14px;
+    line-height: 5px;
+    margin-top: 5px;
+    display: block;
+    color: #909090;
+    font-weight: 500;
+}
+
+
+.schedule__item--empty .schedule__item-counter{
+    background-color: #909090;
+}
+
+.schedule__item--empty .schedule-item_date{
+    color: #909090;
+}
+
+.schedule__item.active,
+.schedule__item:hover{
+    border-color: #0d45ca;
+}
+.lh-20 {
+    line-height: 20px;
+}

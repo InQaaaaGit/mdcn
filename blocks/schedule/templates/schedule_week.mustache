@@ -1,0 +1,15 @@
+<ul class="nav mt-3 row schedule-tabs" role="tablist">
+    {{#week}}
+    <li class="col-xl-2 col-lg-4 col-md-4 col-sm-12">
+        <a class="schedule__item {{active}}" data-toggle="pill" href="#day{{order}}" role="tab">
+                            <span class="schedule__item-counter">
+                                {{counter}}
+                            </span>
+            <span class="schedule__item-text">
+                                <span class="schedule-item_date">{{week}}</span>
+                                <span class="schedule-item_day">{{day}}</span>
+                            </span>
+        </a>
+    </li>
+    {{/week}}
+</ul>

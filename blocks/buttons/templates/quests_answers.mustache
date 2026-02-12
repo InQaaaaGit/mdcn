@@ -1,0 +1,21 @@
+<form id="answers" action="#">
+    {{#quests}}
+        <div class='row'>
+            <div class="col-12">
+                <fieldset class="answer-legend">
+                    <legend>{{name}}</legend>
+                    {{{description}}}
+                    <ul class="answers-list">
+                        {{#answers}}
+                            <li>
+                                {{{answer_html}}}
+                            </li>
+                        {{/answers}}
+                    </ul>
+                </fieldset>
+            </div>
+        </div>
+    {{/quests}}
+    <input type="hidden" name="API" value="send_answers"/>
+    <button id="send_answers" name="API" value="send_answers" class="btn btn-primary">Отправить</button>
+</form>

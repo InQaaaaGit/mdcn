@@ -1,0 +1,12 @@
+{
+    "name": "adob/cdo_uuc_integration",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "a-dob",
+            "email": "adob@ro.ru"
+        }
+    ],
+    "require": {}
+}

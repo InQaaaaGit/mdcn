@@ -1,0 +1,54 @@
+<div class="tab-pane fade" id="finance" role="tabpanel" aria-labelledby="profile-tab">
+    <div class="row">
+        {{#debts_finance}}
+        <div class="col-xl-3 col-lg-3 col-md-3 col-sm-12 col-12">
+            <div class="finance-card">
+                <div class="finance-card_border">
+                </div>
+                <div class="finance-card_info">
+                    <div class="finance-card_info-text">
+                        <p>
+                            <span class="finance-card_info-flow-text">Договор №</span> {{contract_number}}
+                        </p>
+                        {{#contract_date}}
+                        <p>
+                            <span class="finance-card_info-flow-text">от</span> {{contract_date}}
+                        </p>
+                        {{/contract_date}}
+                        {{#additional}}
+                        <p>
+                            <span class="finance-card_info-flow-text">Доп.соглашение №</span> {{additional}}
+                        </p>
+                        {{/additional}}
+                        {{#additional_date}}
+                        <p>
+                            <span class="finance-card_info-flow-text">от</span> {{additional_date}}
+                        </p>
+                        {{/additional_date}}
+                        <p>
+                            <span class="finance-card_info-flow-text">Тип платежа:</span>
+                            {{#type}}{{type}}{{/type}}
+                            {{^type}}нет данных{{/type}}
+                        </p>
+                        {{#plan}}
+                        <p>
+                            <span class="finance-card_info-flow-text">Учебный план:</span>
+                            {{plan}}
+                        </p>
+                        {{/plan}}
+                    </div>
+                    <span class="finance-card_divider"></span>
+                    <div class="finance-card_info-footer">
+                        <p><span class="finance-card_info-flow-text">Сумма:</span> <span class="finance-card_info-price">{{amount_display}}</span></p>
+                        <a
+                          class="finance-card_action"
+                          href="{{{url}}}"
+                          target="_blank"
+                        >Оплатить</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        {{/debts_finance}}
+    </div>
+</div>

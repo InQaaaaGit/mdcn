@@ -1,0 +1,5 @@
+{
+  "require": {
+    "lan/ebs-sdk": "1.2.*"
+  }
+}

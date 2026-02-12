@@ -1,0 +1,35 @@
+<div class="tab-pane fade" id="library" role="tabpanel" aria-labelledby="library-tab">
+    <div class="row">
+        <table class="table table-striped">
+            <thead>
+                <th scope="col">
+                    Книга
+                </th>
+                <th scope="col" class="text-center">
+                    Дата выдачи книги
+                </th>
+                <th scope="col" class="text-center">
+                    Ожидаемая дата возврата
+                </th>
+                <th scope="col" class="text-center">
+                    Фактическая дата возврата
+                </th>
+               <!-- <th scope="col" class="text-center">
+                    Просрочено
+                </th>-->
+            </thead>
+            <tbody>
+                {{#debts_library}}
+                    <tr >
+                        <td>{{title}}</td>
+                        <td class="text-center">{{date_take}}</td>
+                        <td style="color: #0a78d1" class="text-center ">{{date_return_plan}}</td>
+                        <td style="color: #8e662e" class="text-center">{{date_return_fact}}</td>
+                       <!-- <td class="text-center">{{expired_text}}</td>-->
+                    </tr>
+                {{/debts_library}}
+            </tbody>
+        </table>
+
+    </div>
+</div>

@@ -1,0 +1,29 @@
+<div class="container-fluid mt-2">
+    <ul class="nav nav-tabs nav-justified" id="eduplan" role="tablist">
+        {{#eduplan}}
+        <li class="nav-item" role="presentation">
+            <a
+                    class="nav-link"
+                    id="s{{period.number}}-tab"
+                    data-toggle="tab"
+                    href="#s{{period.number }}"
+                    role="tab"
+                    aria-controls="s{{period.number }}"
+                    aria-selected="true">
+                {{period.name}}
+            </a>
+        </li>
+        {{/eduplan }}
+    </ul>
+    <div class="tab-content" id="semesterContent">
+        {{#eduplan}}
+        <div class="tab-pane fade"
+             id="s{{period.number}}"
+             role="tabpanel"
+             aria-labelledby="s{{period.number}}-tab"
+        >
+            {{> block_buttons/eduplan/semester_table }}
+        </div>
+        {{/eduplan}}
+    </div>
+</div>

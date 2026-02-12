@@ -1,0 +1,58 @@
+<ul class="nav nav-tabs backlog__tabs" id="backlog" role="tablist">
+    {{#debts_visible_academic}}
+    <li class="nav-item backlog__tab academy">
+        <a class="nav-link" id="home-tab" data-toggle="tab" href="#academy" role="tab"
+           aria-controls="home" aria-selected="true">
+                    <span class="backlog__tab-title">
+                        <img style="width: 33px" src="/blocks/buttons/pix/education.png" alt="debts" />
+                        <span class="backlog__tab-title_text">Академические <br> долги</span>
+                    </span>
+            <span class="academy-counter">{{debts_academic_count}}</span>
+        </a>
+    </li>
+    {{/debts_visible_academic}}
+    <li class="backlog__tabs-divider"></li>
+    {{#debts_visible_finance}}
+    <li class="backlog__tab finance">
+        <a id="profile-tab" data-toggle="tab" href="#finance" role="tab"
+           aria-controls="profile" aria-selected="false">
+                    <span class="backlog__tab-title">
+                        <svg style="margin-left: -5px" xmlns="http://www.w3.org/2000/svg"
+                             xmlns:xlink="http://www.w3.org/1999/xlink" width="33"
+                             height="25" viewBox="0 0 33 25">
+                            <defs>
+                                <clipPath id="clip-_1_1">
+                                    <rect width="33" height="25"/>
+                                </clipPath>
+                            </defs>
+                            <g id="_1_1" data-name="1 – 1" clip-path="url(#clip-_1_1)">
+                                <rect width="33" height="25" fill="#fff"/>
+                                <path id="Контур_2" data-name="Контур 2"
+                                      d="M95.58,38.85H90.37v3.72H86.29V38.85H83v-3.3h3.32V33.83H83v-3.3h3.32V19h9a9.16,9.16,0,0,1,6.23,2,6.84,6.84,0,0,1,2.33,5.41,6.8,6.8,0,0,1-2.22,5.39,9.19,9.19,0,0,1-6.17,2H90.37v1.72h5.21Zm-5.21-8.32h4.87a5,5,0,0,0,3.37-1,3.83,3.83,0,0,0,1.17-3.05,4,4,0,0,0-1.15-3,4.41,4.41,0,0,0-3.15-1.2H90.37Z"
+                                      transform="translate(-76.794 -17.986)" fill="#9b51e0"/>
+                            </g>
+                        </svg>
+                        <span class="backlog__tab-title_text">Финансовые <br> задолженности</span>
+                    </span>
+            <span class="finance-counter">{{debts_finance_amount}}</span>
+        </a>
+    </li>
+    {{/debts_visible_finance}}
+    <li class="backlog__tabs-divider"></li>
+
+    <li class="nav-item backlog__tab academy">
+        <a class="nav-link" id="library-tab" data-toggle="tab" href="#library" role="tab"
+           aria-controls="library">
+                    <span class="backlog__tab-title">
+                        <img style="width: 33px" src="/blocks/buttons/pix/books.png" alt="debts" />
+                        <span class="backlog__tab-title_text">Библиотечные <br>задолженности</span>
+                    </span>
+        </a>
+    </li>
+</ul>
+
+<div class="tab-content" id="myTabContent">
+    {{> block_buttons/debts_academic_content }}
+    {{> block_buttons/debts_finance_content }}
+    {{> block_buttons/debts_library_content }}
+</div>

@@ -1,0 +1,128 @@
+<div class="container">
+
+    <ul class="row nav nav-pills mb-3 grade-tabs" id="pills-tab" role="tablist">
+        {{#sheets}}
+            <li class="col-12 col-md-6 nav-item">
+                <a class="nav-link grade-link" data-toggle="pill" href="#ep{{GUID}}" role="tab" aria-selected="true">
+                    {{group}} {{discipline}}
+                </a>
+            </li>
+        {{/sheets}}
+    </ul>
+
+    <hr class="mb-4">
+
+    <div class="tab-content" id="pills-tabContent">
+        {{#sheets}}
+            <div class="tab-pane fade" id="ep{{GUID}}" role="tabpanel" aria-labelledby="pills-home-tab">
+                <div class="row-fluid">
+                    <div class="col-12 col-md-4">
+                        <div class="grade-item"><b>Вид контроля:</b> {{ControlType}}</div>
+                        <div class="grade-item"><b>Подразделение:</b> {{division}}
+                        </div>
+                        <div class="grade-item"><b>Профиль/специализация:</b> {{profile}}
+                        </div>
+                        <div class="grade-item"><b>Курс:</b> {{course}}, {{semester}}</div>
+                        <div class="grade-item"><b>Группа:</b> {{group}}</div>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <div class="grade-item"><b>Дисциплина:</b> {{discipline}}</div>
+                        <div class="grade-item"><b>Форма обучения:</b> {{formstudy}}</div>
+                        <div class="grade-item"><b>Направление/специальность:</b> {{speacility}}
+                        </div>
+                        <div class="grade-item"><b>Дата экзамена/зачета:</b> {{date}}</div>
+                        <div class="grade-item"><b>Тип ведомости:</b> {{type}}</div>
+                        <div class="grade-item"><b>Ведомость:</b> {{NameSheet}}</div>
+                    </div>
+                    <div class="col-12 col-md-4 ">
+                        {{{teachers_table}}}
+                        {{#end}}
+                            <button type="button" class="btn btn-primary w-100 g "
+                                    data-toggle="modal"
+                                    data-target="#myModal{{GUID}}">
+                                Закрыть ведомость
+                            </button>
+                        {{/end}}
+
+                        {{#agreed}}
+                            <button style = 'width:100%; font-size:20px;' type='button' class='btn btn-dark p'
+                                    value='{{GUID}}'>
+                                Согласовать
+                            </button>
+                        {{/agreed}}
+                    </div>
+                </div>
+                <hr class="mb-4">
+                <div class="row-fluid">
+                    <div class="col-12">
+                        <!-- <table class="grade-table w-100">
+                             <thead>
+                             <tr>
+                                 <th>ФИО студента</th>
+                                 <th>Зачетная книга</th>
+                                 <th>Отметка</th>
+                                 <th>Поставил отметку</th>
+                             </tr>
+                             </thead>
+                             <tbody>
+                             <tr>
+                                 <td>Константиновский Константин Константинович</td>
+                                 <td>26070117113</td>
+                                 <td>
+                                     <select name="" class="select-arrows-blue">
+                                         <option>Отлично</option>
+                                         <option>Не явился</option>
+                                         <option>Хорошо</option>
+                                         <option>Удовлетворительно</option>
+                                         <option>Неудовлетворительно</option>
+                                         <option>Не допушен</option>
+                                     </select>
+                                 </td>
+                                 <td>Железнов Олег Владимирович</td>
+                             </tr>
+                             <tr>
+                                 <td>Константиновский Константин Константинович</td>
+                                 <td>26070117113</td>
+                                 <td>
+                                     <select name="" class="select-arrows-blue">
+                                         <option>Удовлетворительно</option>
+                                         <option>Не явился</option>
+                                         <option>Хорошо</option>
+                                         <option>Удовлетворительно</option>
+                                         <option>Неудовлетворительно</option>
+                                         <option>Не допушен</option>
+                                     </select>
+                                 </td>
+                                 <td>Железнов Олег Владимирович</td>
+                             </tr>
+                             </tbody>
+                         </table>-->
+                        {{{table_students}}}
+                        <div class="modal" style="position: fixed !important;" id="myModal{{GUID}}">
+                            <div class="modal-dialog">
+                                <div class="modal-content">
+                                    <div class="modal-header">
+                                        <h4 class="modal-title">Закрытие ведомости</h4>
+                                        <button type="button" class="close" data-dismiss="modal"></button>
+                                    </div>
+                                    <div class="modal-body">
+                                        Вы закрываете ведомость. Вы уверены?
+                                    </div>
+                                    <div class="modal-footer">
+                                        <button value="{{GUID}}" type="button" class="btn btn-success"
+                                                data-dismiss="modal">Да
+                                        </button>
+                                        <button type="button" class="btn btn-danger" data-dismiss="modal">Нет</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        {{/sheets}}
+    </div>
+</div>
+{{#js}}
+
+{{/js}}

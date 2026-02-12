@@ -1,0 +1,53 @@
+html, body{
+    margin:0px;
+    padding:0px;
+    height:100%;
+    overflow:hidden;
+}
+.dhx_cal_event_line{
+    height:50px;
+    white-space:normal;
+    text-align:center;
+}
+.dhx_cal_event .dhx_body, .dhx_cal_event_line {
+    height:50px;
+}
+.dhx_cal_event_clear{
+    height:100px;
+    white-space:normal;
+    text-align:center;
+}
+.dhx_cal_event{
+    height:100px;
+    white-space:normal;
+    text-align:center;
+}
+
+.dhx_cal_event_clear.event_practice{
+    color:orange !important;
+}
+
+
+.dhx_cal_event.event_practice div.dhx_footer{
+    background-color: transparent !important;
+}
+
+
+
+.dhx_cal_event.event_practice div, .dhx_cal_event_line.event_practice{
+    background-color: orange !important;
+    border-color: #a36800 !important;
+}
+
+
+/* .weekday{
+    background: #12be00;
+    opacity: 0.25;
+} */
+/* .weekday_month .dhx_month_body  {
+   // background-color: #a3e69c ;
+}
+.weekday_month .dhx_month_head  {
+    background-color: #a3e69c ;
+} */
+

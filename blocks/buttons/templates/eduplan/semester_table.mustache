@@ -1,0 +1,30 @@
+<table class="table table-bordered table-striped" style="text-align: center">
+    <thead >
+        <tr>
+            <td>Тип записи</td>
+            <td>Наименование дисциплины</td>
+            <td>Форма контроля</td>
+            <td>Всего аудиторных часов</td>
+            <td>Лекции</td>
+            <td>Практические</td>
+            <td>Лабораторные</td>
+            <td>Самостоятельная работа студента</td>
+        </tr>
+    </thead>
+    <tbody>
+    {{#disciplines}}
+        <tr>
+
+            <td class="cell">{{discipline.recordtype}}</td>
+            <td class="cell">{{discipline.name}}</td>
+            <td class="cell">{{formcontrol.0.name}}</td>
+            <td class="cell">{{all}}</td>
+            <td class="cell">{{lection}}</td>
+            <td class="cell">{{labaratory}}</td>
+            <td class="cell">{{practice}}</td>
+            <td class="cell">{{selflearning}}</td>
+
+        </tr>
+    {{/disciplines}}
+    </tbody>
+</table>

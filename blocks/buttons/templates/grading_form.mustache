@@ -1,0 +1,85 @@
+<form action='#' id='send_grading_user_report'>
+    <div class="container">
+        <div class="row">
+            <div class="col-6">
+                <h1 class="text-center">Вид контроля: {{params.control}}</h1>
+            </div>
+            <div class="col-6">
+                <h1 class="text-center">
+                    Загруженная работа: {{{file_link}}}
+                </h1>
+            </div>
+        </div>
+        <div class="row mt-2">
+            <div class="col-12">
+                {{{criteria}}}
+                <input type='hidden' name='user_id' value='{{params.user_id}}'>
+                <input type='hidden' name='courseid' value='{{params.course_id}}'>
+                <input type='hidden' name='control' value='{{params.control_name}}'>
+                <input type='hidden' name='deadline' value='{{params.deadline}}'>
+                <input type='hidden' name='file_id' value='{{params.file_id}}'>
+                <input type='hidden' name='teacher_type' value='{{params.current_role}}'>
+                <input type='hidden' name='yp' value='{{params.yp}}'>
+
+            </div>
+        </div>
+        <div class="row mt-4">
+            <div class="col-12 h2">
+                Преподаватель: {{{f_teacher}}}
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-3">
+                <label for="grade">Оценка</label>
+                <input id="grade" value="" name="grade" style="width: 100%;"
+                       type="number" min="0" max="100" class="form-control form-control-lg"
+                    {{is_first_teacher}}>
+            </div>
+            <div class="col-9">
+                <label for="commentary">Комментарий</label>
+                <textarea id="commentary" value="" name="commentary"
+                          class="form-control" {{is_first_teacher}}></textarea>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-12 h2">
+               Второй преподаватель: {{{d_teacher}}}
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-3">
+                <label for="grade_d">Оценка второго преподавателя</label>
+                <input id="grade_d" value="" name="grade_d" style="width: 100%;"
+                       type="number" min="0" max="100" class="form-control form-control-lg"
+                    {{is_second_teacher}}>
+            </div>
+            <div class="col-9">
+                <label for="commentary_d">Комментарий второго преподавателя</label>
+                <textarea id="commentary_d" value="" name="commentary_d"
+                          class="form-control" {{is_second_teacher}}></textarea>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-12">
+                <label for="v">Согласованная оценка</label>
+                <input id="v" name="v" type="number" min="0" max="100" class="form-control form-control-lg">
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-12">
+                <button id='button_send' name='API' class='btn btn-primary rounded w-100 mt-4'
+                        value='send_grading_user_report'>Отправить
+                </button>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-12">
+            <textarea id="forum" data-file-id="4079" data-user-id="2" type="text" placeholder="Ваш комментарий"
+                      class="form-control" aria-describedby="forum_send"></textarea>
+                <button class="btn btn-outline-secondary" type="button" id="forum_send">Оставить комментарий</button>
+            </div>
+        </div>
+        {{{messages}}}
+    </div>
+
+</form>

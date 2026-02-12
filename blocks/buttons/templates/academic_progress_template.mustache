@@ -1,0 +1,22 @@
+<div class="mt-3">
+    <ul class="nav nav-pills mb-3" id="academic-tab" role="tablist">
+        {{#progress}}
+            <li class="academic-item">
+                <a class="academic-link {{first}}" id="pills-{{semester}}"
+                   data-toggle="pill" href="#ep{{semester}}" role="tab"
+                   aria-selected="true"
+                >{{semester}} семестр</a>
+                <!--aria-selected="true"-->
+            </li>
+        {{/progress}}
+
+    </ul>
+    <div class="tab-content" id="pills-tabContent">
+        {{#progress}} <!-- active-->
+            <div class="tab-pane fade show {{first}}" id="ep{{semester}}" role="tabpanel" aria-labelledby="pills-{{semester}}"> <!---->
+                {{{table_progress}}}
+            </div>
+        {{/progress}}
+    </div>
+</div>
+

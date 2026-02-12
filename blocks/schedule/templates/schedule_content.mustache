@@ -1,0 +1,43 @@
+
+<div class="tab-content">
+    {{#schedule_content}}
+    <div class="tab-pane fade {{show}}" id="day{{order}}" role="tabpanel">
+        <table class="schedule-table">
+            <thead>
+            <tr>
+                <td class="schedule-table_first-column">Время</td>
+                <td class="schedule-table_second-column">Место</td>
+                <td></td>
+                <td></td>
+            </tr>
+            </thead>
+            <tbody>
+                {{#schedule_table}}
+                    <tr>
+                        <td class="schedule-table_time-column">
+                            <div class="schedule-table_time">
+                                {{schedule_table_time}}
+                            </div>
+                        </td>
+                        <td class="schedule-table_place-column">
+                            <div class="schedule-table_place">
+                                <div class="schedule-table_adress">
+                                    {{schedule_table_adress}}
+                                </div>
+                        </td>
+                        <td class="schedule-table_info-column">
+                            <div class="schedule-table_type type-color--blue">{{schedule_table_type}}</div>
+                            <div class="schedule-table_exam">{{schedule_table_name}}</div>
+                            <div class="schedule-table_category">{{schedule_table_category}}</div>
+                        </td>
+                        <td>
+                            {{{link}}}
+                        </td>
+                       
+                    </tr>
+                {{/schedule_table}}
+            </tbody>
+        </table>
+    </div>
+    {{/schedule_content}}
+</div>

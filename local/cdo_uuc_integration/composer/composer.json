@@ -1,0 +1,12 @@
+{
+    "name": "cdo/uuc_integration",
+    "require": {
+        "guzzlehttp/guzzle": "^7.0"
+    },
+    "authors": [
+        {
+            "name": "Anatoly Dobychin",
+            "email": "31900584+a-dob@users.noreply.github.com"
+        }
+    ]
+}

@@ -1,0 +1,8 @@
+{
+    "name": "vendor/cdo",
+    "description": "cdo",
+    "require": {
+        "guzzlehttp/guzzle": "^7.3",
+        "dg/mysql-dump": "^1.5"
+    }
+}

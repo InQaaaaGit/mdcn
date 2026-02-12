@@ -1,0 +1,91 @@
+<div class="container">
+    <div class="attendance-block">
+        <div class="attendance-discipline">
+            <span class="lightblue">Дисциплина:&nbsp;</span> {{attendances.discipline_name}}
+        </div>
+        <div class="attendance-separator"></div>
+        <div class="attendance-date">
+            <span class="lightblue">Дата занятия:&nbsp;</span>{{attendances.d}}
+        </div>
+        <div class="attendance-separator"></div>
+        <div class="attendance-time">
+            <span class="lightblue">Время:&nbsp;</span>{{attendances.uid_doc.time_realse}}
+        </div>
+
+        <div class="attendance-info">
+            {{attendances.uid_doc.name}}
+        </div>
+    </div>
+    <hr class="mb-4 mt-4">
+    <input type="hidden" id="guid_doc" value="{{attendances.uid_doc.uid}}">
+
+    {{#attendances.prev_exist}}
+        <button id="get_prev" class="btn btn-success"> Предзаполнить на основании предыдущей пары этой дисциплины </button>
+        <input id="doc_attendance" type="hidden" value="{{attendances.prev}}">
+        <br>
+    {{/attendances.prev_exist}}
+
+    <button type="button" class="btn btn-primary g" data-toggle="modal"
+            data-target="#myModal{{attendances.uid_doc.uid}}">
+        Закрыть ведомость
+    </button>
+    {{{attendances.table_attendance}}}
+    <!--<table class="attendance-table">
+        <thead>
+        <tr>
+            <th>Отметка посещаемости</th>
+            <th>ФИО</th>
+            <th>Комментарий</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+            <td>
+                <label class="checkbox-container">
+                    <input type="checkbox" disabled>
+                    <span class="checkmark"></span>
+                </label>
+            </td>
+            <td>Дуняшина Марина Святославовна</td>
+            <td><textarea placeholder="ваш коментарий"></textarea></td>
+        </tr>
+        <tr>
+            <td>
+                <label class="checkbox-container">
+                    <input type="checkbox" checked="checked">
+                    <span class="checkmark"></span>
+                </label>
+            </td>
+            <td>Дуняшина Марина Святославовна</td>
+            <td><textarea placeholder="ваш коментарий"></textarea></td>
+        </tr>
+        </tbody>
+    </table>-->
+</div>
+
+<div class="modal" style="position: fixed !important;" id="myModal{{attendances.uid_doc.uid}}">
+    <div class="modal-dialog">
+        <div class="modal-content">
+
+            <!-- Modal Header -->
+            <div class="modal-header">
+                <h4 class="modal-title">Закрытие ведомости</h4>
+                <button type="button" class="close" data-dismiss="modal"></button>
+            </div>
+
+            <!-- Modal body -->
+            <div class="modal-body">
+                Вы закрываете ведомость. Вы уверены?
+            </div>
+
+            <!-- Modal footer -->
+            <div class="modal-footer">
+                <button type="button" id="send_end" value="{{attendances.uid_doc.uid}}" class="btn btn-success"
+                        data-dismiss="modal">Да
+                </button>
+                <button type="button" class="btn btn-danger" data-dismiss="modal">Нет</button>
+            </div>
+
+        </div>
+    </div>
+</div>
